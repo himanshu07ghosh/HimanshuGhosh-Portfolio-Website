@@ -122,11 +122,11 @@ export default function Hero() {
           </div>
 
           <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-3 font-mono text-xs text-haze">
-            <span>45+ DSA problems solved</span>
+            <span>105+ DSA problems solved</span>
             <span className="hidden sm:inline text-line">/</span>
-            <span>5+ web apps deployed</span>
+            <span>13+ web apps deployed</span>
             <span className="hidden sm:inline text-line">/</span>
-            <span>8.55 CGPA</span>
+            <span>8.65 CGPA</span>
           </div>
         </motion.div>
 
