@@ -22,7 +22,7 @@ const ACHIEVEMENTS = [
   },
   {
     icon: GraduationCap,
-    title: "85+ DSA Problems",
+    title: "105+ DSA Problems",
     detail: "Solved on LeetCode & GFG",
   },
 ];
@@ -74,7 +74,7 @@ export default function About() {
             </div>
             <div className="absolute -bottom-6 right-4 glass rounded-2xl px-5 py-3 font-mono text-xs text-paper shadow-card">
               <p className="text-signal">CGPA</p>
-              <p className="text-2xl font-display text-paper">8.55</p>
+              <p className="text-2xl font-display text-paper">8.65</p>
             </div>
           </motion.div>
 
